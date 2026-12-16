@@ -1,18 +1,18 @@
-Projected Draft Results Through Week 13
+Projected Draft Results Through Week 14
 (name, current potential points):
 
- 1.       RAoverload  1074.70
- 2.       spencer461  1352.82
- 3.         ecaylor2  1485.52  (-> spencer461)
- 4. KolbymofoElliott  1504.60  (-> MaxSwag69)
- 5.     dylancaylor2  1550.20  (-> RAoverload)
- 6.       NovoLocity  1685.84
+ 1.       RAoverload  1192.00
+ 2.       spencer461  1463.20
+ 3. KolbymofoElliott  1590.20  (-> MaxSwag69)
+ 4.         ecaylor2  1628.48  (-> spencer461)
+ 5.     dylancaylor2  1695.98  (-> RAoverload)
+ 6.       NovoLocity  1824.46
 -------------------------------------------
- 7.        BossHondo  1708.14
- 8.        MaxSwag69  1782.30
- 9.       dylanrocha  1859.32
-10.        Brindin55  1939.90
-11.          ajlong6  1954.46  (-> dylancaylor2)
-12.      JamesHarris  2091.50  (-> spencer461)
-13.      BradynKlein  2143.80
-14.          Krod005  2166.24  (-> spencer461)
+ 7.        BossHondo  1858.74
+ 8.        MaxSwag69  1947.76
+ 9.       dylanrocha  2003.10
+10.        Brindin55  2043.68
+11.          ajlong6  2091.50  (-> dylancaylor2)
+12.      JamesHarris  2248.24  (-> spencer461)
+13.      BradynKlein  2288.52
+14.          Krod005  2330.42  (-> spencer461)
